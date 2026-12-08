@@ -5,7 +5,7 @@
 #   ./scripts/gerar-ipa.sh
 #
 # O número do build vem da data e hora (ex.: 20261011.1530), então cada envio
-# tem um número novo sem mexer no pubspec.yaml. A versão (ex.: 0.1.0) continua
+# tem um número novo sem mexer no pubspec.yaml. A versão (ex.: 1.0.0) continua
 # vindo do pubspec.yaml.
 set -euo pipefail
 

@@ -35,7 +35,7 @@ Passo a passo para mandar o Bowie para outras pessoas testarem no iPhone. Identi
 2. Abra o app **Transporter** (Mac App Store), entre com o Apple ID, arraste o `.ipa` e clique em **Deliver**.
 3. Em 10 a 30 minutos o build aparece em **App Store Connect → Bowie → TestFlight**.
 
-A versão que aparece para os testadores (ex.: 0.1.0) vem de `version:` no `pubspec.yaml`. Mude quando quiser marcar uma etapa.
+A versão que aparece para os testadores e na loja (ex.: 1.0.0) vem de `version:` no `pubspec.yaml`. Ela precisa ser igual ao número da versão criada no App Store Connect (veja [publicar na App Store](app-store.md)). Mude quando quiser marcar uma etapa.
 
 ## 5. Testadores
 
