@@ -6,7 +6,7 @@
 #
 # O código da versão (versionCode) vem do relógio, em minutos desde 1970
 # (ex.: 29904165), então cada envio tem um número maior sem mexer no
-# pubspec.yaml. A versão (ex.: 0.1.0) continua vindo do pubspec.yaml.
+# pubspec.yaml. A versão (ex.: 1.0.0) continua vindo do pubspec.yaml.
 # Guia: docs/guias/play-store.md
 set -euo pipefail
 
